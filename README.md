@@ -37,8 +37,8 @@ Root
     - [官方网站重定向至Plus版.js](https://github.com/cjy0812/inspect-plus/raw/refs/heads/main/userscripts/url-redirect.user.js) - [GitHub发布页](https://github.com/cjy0812/inspect-plus)
 
 - 其它辅助工具 - [最新在线版](https://lhj3432.github.io/)：
-    - json5.html 支持导入所有格式文件，导出为json/json5
-    - GKD订阅文件工具 含创建和可视化编辑功能；支持json5格式化，支持格式 md txt ts json json5 html 
+    - [json5.html](https://lhj3432.github.io/Tool/json5格式化查错工具.html) 支持导入所有格式文件，导出为json/json5
+    - [GKD订阅文件工具](https://lhj3432.github.io/Tool/GKD订阅文件可视化工具.html) 含创建和可视化编辑功能；支持json5格式化，支持格式 md txt ts json json5 html 
 
 - 第三方规则
     - [在GitHub搜索](https://github.com/topics/gkd-subscription)
